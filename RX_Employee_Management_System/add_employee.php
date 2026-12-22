@@ -1,0 +1,1 @@
+<?php define('EDIT',false);require 'employee_form.php';

@@ -1,0 +1,1 @@
+<?php require 'partials/db_connect.php'; go(empty($_SESSION['admin_id'])?'login.php':'dashboard.php');

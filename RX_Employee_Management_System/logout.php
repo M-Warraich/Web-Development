@@ -1,0 +1,1 @@
+<?php require 'partials/db_connect.php';$_SESSION=[];session_destroy();go('login.php');

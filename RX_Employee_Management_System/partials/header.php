@@ -1,0 +1,1 @@
+<?php $title=$title??'Dashboard'; ?><!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title><?=e($title)?> | RX Employee Management</title><link rel="stylesheet" href="assets/style.css"></head><body><div class="layout">

@@ -1,0 +1,1 @@
+<?php require 'partials/db_connect.php';admin_only();if($_SERVER['REQUEST_METHOD']!=='POST')go('departments.php');check_token();$id=(int)($_POST['id']??0);$s=$conn->prepare('DELETE FROM departments WHERE id=?');$s->bind_param('i',$id);$s->execute();go('departments.php');

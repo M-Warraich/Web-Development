@@ -1,0 +1,1 @@
+</main><footer>© <?=date('Y')?> RX Employee Management System</footer></section></div><script src="assets/script.js"></script></body></html>
