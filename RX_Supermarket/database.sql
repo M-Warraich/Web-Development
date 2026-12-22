@@ -1,0 +1,22 @@
+CREATE DATABASE IF NOT EXISTS rx_supermarket
+CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci;
+USE rx_supermarket;
+
+CREATE TABLE IF NOT EXISTS users (
+    sno INT AUTO_INCREMENT PRIMARY KEY,
+    username VARCHAR(100) NOT NULL UNIQUE,
+    password VARCHAR(255) NOT NULL,
+    dt TIMESTAMP DEFAULT CURRENT_TIMESTAMP
+);
+
+CREATE TABLE IF NOT EXISTS products (
+    sno INT AUTO_INCREMENT PRIMARY KEY,
+    user_id INT NOT NULL,
+    product_name VARCHAR(150) NOT NULL,
+    category VARCHAR(100) NOT NULL,
+    price DECIMAL(10,2) NOT NULL,
+    quantity INT NOT NULL,
+    dt TIMESTAMP DEFAULT CURRENT_TIMESTAMP,
+    CONSTRAINT fk_products_user FOREIGN KEY (user_id)
+        REFERENCES users(sno) ON DELETE CASCADE
+);
